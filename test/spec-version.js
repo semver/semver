@@ -3,7 +3,7 @@ const fs = require('fs')
 const path = require('path')
 
 const root = path.join(__dirname, '..')
-const spec = fs.readFileSync(path.join(root, 'semver.md'), 'utf8')
+const spec = fs.readFileSync(path.join(root, 'semver.md'), 'utf8').replace(/\r\n/g, '\n')
 const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'))
 const citation = fs.readFileSync(path.join(root, 'CITATION.cff'), 'utf8')
 

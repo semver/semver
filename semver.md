@@ -80,7 +80,7 @@ interpreted as described in [RFC 2119](https://tools.ietf.org/html/rfc2119).
 
 1. Major version X (X.y.z | X > 0) MUST be incremented if any backwards
    incompatible changes are introduced to the public API. It MAY include minor
-   and patch level changes. Patch and minor version MUST be reset to 0 when major
+   and patch level changes. Patch and minor versions MUST be reset to 0 when major
    version is incremented.
 
 Tagging Specification (SemVerTag)
