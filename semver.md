@@ -39,7 +39,7 @@ interpreted as described in [RFC 2119](https://tools.ietf.org/html/rfc2119).
 
 1. Software using Semantic Versioning MUST declare a public API. This API
    could be declared in the code itself or exist strictly in documentation.
-   However it is done, it should be precise and comprehensive.
+   However it is done, it SHOULD be precise and comprehensive.
 
 1. A normal version number MUST take the form X.Y.Z where X, Y, and Z are
    integers. X is the major version, Y is the minor version, and Z is the patch
@@ -59,10 +59,10 @@ interpreted as described in [RFC 2119](https://tools.ietf.org/html/rfc2119).
    instance: 1.0.0-alpha1 < 1.0.0-beta1 < 1.0.0-beta2 < 1.0.0-rc1 < 1.0.0.
 
 1. Once a versioned package has been released, the contents of that version
-   MUST NOT be modified. Any modifications must be released as a new version.
+   MUST NOT be modified. Any modifications MUST be released as a new version.
 
-1. Major version zero (0.y.z) is for initial development. Anything may change
-   at any time. The public API should not be considered stable.
+1. Major version zero (0.y.z) is for initial development. Anything MAY change
+   at any time. The public API SHOULD NOT be considered stable.
 
 1. Version 1.0.0 defines the public API. The way in which the version number
    is incremented after this release is dependent on this public API and how it
