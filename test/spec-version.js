@@ -7,7 +7,7 @@ const spec = fs.readFileSync(path.join(root, 'semver.md'), 'utf8').replace(/\r\n
 const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'))
 const citation = fs.readFileSync(path.join(root, 'CITATION.cff'), 'utf8')
 
-assert(spec.startsWith('Semantic Versioning 1.0.0\n'))
+assert.strictEqual(spec.split('\n', 1)[0], 'Semantic Versioning 1.0.0')
 assert(spec.includes('Tagging Specification (SemVerTag)'))
 assert(!spec.includes('Semantic Versioning 2.0.0'))
 assert(!spec.includes('Backus–Naur Form Grammar for Valid SemVer Versions'))
