@@ -42,8 +42,9 @@ interpreted as described in [RFC 2119](https://tools.ietf.org/html/rfc2119).
    However it is done, it SHOULD be precise and comprehensive.
 
 1. A normal version number MUST take the form X.Y.Z where X, Y, and Z are
-   integers. X is the major version, Y is the minor version, and Z is the patch
-   version. Each element MUST increase numerically. For
+   non-negative integers, and MUST NOT contain leading zeroes. X is the major
+   version, Y is the minor version, and Z is the patch version. Each element
+   MUST increase numerically. For
    instance: 1.9.0 -> 1.10.0 -> 1.11.0.
 
 1. When a major version number is incremented, the minor version and patch
@@ -51,12 +52,13 @@ interpreted as described in [RFC 2119](https://tools.ietf.org/html/rfc2119).
    patch version MUST be reset to zero. For instance: 1.1.3 -> 2.0.0 and 2.1.7 ->
    2.2.0.
 
-1. A pre-release version number MAY be denoted by appending an arbitrary
-   string immediately following the patch version and a dash. The string MUST be
-   comprised of only alphanumerics plus dash [0-9A-Za-z-]. Pre-release versions
-   satisfy but have a lower precedence than the associated normal version.
-   Precedence SHOULD be determined by lexicographic ASCII sort order. For
-   instance: 1.0.0-alpha1 < 1.0.0-beta1 < 1.0.0-beta2 < 1.0.0-rc1 < 1.0.0.
+1. A pre-release version number MAY be denoted by appending a period or dash
+   followed by an arbitrary string immediately following the patch version. The
+   string MUST be comprised of only alphanumerics plus dash [0-9A-Za-z-].
+   Pre-release versions satisfy but have a lower precedence than the associated
+   normal version. Precedence SHOULD be determined by lexicographic ASCII sort
+   order. For instance: 1.0.0-alpha1 < 1.0.0-beta1 < 1.0.0-beta2 < 1.0.0-rc1 <
+   1.0.0.
 
 1. Once a versioned package has been released, the contents of that version
    MUST NOT be modified. Any modifications MUST be released as a new version.
