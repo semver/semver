@@ -173,7 +173,7 @@ API can keep everyone and everything running smoothly.
 ### What do I do if I accidentally release a backwards incompatible change as a minor version?
 
 As soon as you realize that you've broken the Semantic Versioning spec, fix
-the problem and release a new minor version that corrects the problem and
+the problem and release a new patch version that corrects the problem and
 restores backwards compatibility. Remember, it is unacceptable to modify
 versioned releases, even under this circumstance. If it's appropriate,
 document the offending version and inform your users of the problem so that
