@@ -5,7 +5,7 @@
   "main": "semver.md",
   "scripts": {
     "lint": "remark -qf semver.md",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test/consistency.js"
   },
   "repository": {
     "type": "git",
@@ -19,7 +19,7 @@
     "spec"
   ],
   "author": "",
-  "license": "ISC",
+  "license": "CC-BY-3.0",
   "bugs": {
     "url": "https://github.com/semver/semver/issues"
   },
