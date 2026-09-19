@@ -32,7 +32,7 @@ assert.match(
 );
 assert.match(
   citation,
-  /\nversion: 2\.0\.0\n/,
+  /^version:\s*"?2\.0\.0"?\r?$/m,
   'CITATION.cff should cite version 2.0.0'
 );
 assert.match(
