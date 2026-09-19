@@ -9,5 +9,5 @@ title: Semantic Versioning Specification
 version: 1.0.0
 date-released: 2011-09-07
 url: "https://semver.org"
-repository-code: "https://github.com/mydickassbusiness/semver"
+repository-code: "https://github.com/semver/semver"
 license: "CC-BY-3.0"

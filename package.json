@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mydickassbusiness/semver.git"
+    "url": "git+https://github.com/semver/semver.git"
   },
   "keywords": [
     "semver",
@@ -21,9 +21,9 @@
   "author": "",
   "license": "CC-BY-3.0",
   "bugs": {
-    "url": "https://github.com/mydickassbusiness/semver/issues"
+    "url": "https://github.com/semver/semver/issues"
   },
-  "homepage": "https://github.com/mydickassbusiness/semver#readme",
+  "homepage": "https://github.com/semver/semver#readme",
   "devDependencies": {
     "remark-cli": "^11.0.0",
     "remark-frontmatter": "^2.0.0",
