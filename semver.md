@@ -43,7 +43,7 @@ interpreted as described in [RFC 2119](https://tools.ietf.org/html/rfc2119).
 
 1. A normal version number MUST take the form X.Y.Z where X, Y, and Z are
    integers. X is the major version, Y is the minor version, and Z is the patch
-   version. Each element MUST increase numerically by increments of one. For
+   version. Each element MUST increase numerically. For
    instance: 1.9.0 -> 1.10.0 -> 1.11.0.
 
 1. When a major version number is incremented, the minor version and patch
