@@ -1,15 +1,15 @@
 {
   "name": "semver-spec",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "description": "Semantic Versioning Specification",
   "main": "semver.md",
   "scripts": {
     "lint": "remark -qf semver.md",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test/spec-version.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/semver/semver.git"
+    "url": "git+https://github.com/mydickassbusiness/semver.git"
   },
   "keywords": [
     "semver",
@@ -19,11 +19,11 @@
     "spec"
   ],
   "author": "",
-  "license": "ISC",
+  "license": "CC-BY-3.0",
   "bugs": {
-    "url": "https://github.com/semver/semver/issues"
+    "url": "https://github.com/mydickassbusiness/semver/issues"
   },
-  "homepage": "https://github.com/semver/semver#readme",
+  "homepage": "https://github.com/mydickassbusiness/semver#readme",
   "devDependencies": {
     "remark-cli": "^11.0.0",
     "remark-frontmatter": "^2.0.0",
